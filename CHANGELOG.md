@@ -9,8 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [1.0.0] - 2026
 ### Added
-- Initial v1.0.0 release as part of the GenesisAeon ecosystem-wide 1.0.0
-  milestone.
+- Initial implementation of `diffusive-routing` (GenesisAeon Package 30):
+  entropic resistance field, Turing-style reaction-diffusion field update,
+  diffusive shortest-path router, S_A/S_V entropy duality, per-link and
+  network-wide CREP tensor, and an OSPF-style shortest-path benchmark.
+- `DiffusiveRouting` Diamond Interface (`run_cycle`, `get_crep_state`,
+  `get_utac_state`, `get_phase_events`, `to_zenodo_record`) and CLI
+  (`run`, `compare-ospf`, `visualise`).
 - Standardized release tooling: `.zenodo.json`, GitHub Actions release
   workflow (`.github/workflows/release.yml`), `RELEASE_GUIDE.md`,
   `CONTRIBUTING.md`, issue/PR templates.

@@ -1,6 +1,6 @@
 {
-  "title": "diamond-setup — P-INFRA-1: Universal Python project scaffold — generate professional project skeletons in seconds",
-  "description": "<p>Universal Python project scaffold — generate professional project skeletons in seconds.</p><p>Part of the <strong>GenesisAeon</strong> ecosystem (P-INFRA-1, domain: ecosystem infrastructure / template scaffold).</p><p>See <a href=\"https://github.com/GenesisAeon/diamond-setup\">github.com/GenesisAeon/diamond-setup</a> for source, documentation, and reproducibility notebooks.</p>",
+  "title": "diffusive-routing — Package 30: Entropy-minimizing network routing via diffusive resistance fields",
+  "description": "<p>Entropy-minimizing network routing — packets are routed along paths of minimum entropic resistance, with the resistance field evolving under a Turing-style reaction-diffusion process driven by network load.</p><p>Part of the <strong>GenesisAeon</strong> ecosystem (P30, domain: network science). Implements the GenesisAeon Diamond Interface (run_cycle, get_crep_state, get_utac_state, get_phase_events, to_zenodo_record) and the CREP (Coherence-Resonance-Emergence-Poetics) tensor framework.</p><p>See <a href=\"https://github.com/GenesisAeon/diffusive-routing\">github.com/GenesisAeon/diffusive-routing</a> for source, documentation, and reproducibility notebooks.</p>",
   "creators": [
     {
       "name": "Römer, Johann",
@@ -12,9 +12,11 @@
   "access_right": "open",
   "keywords": [
     "GenesisAeon",
-    "P-INFRA-1",
-    "ecosystem infrastructure",
-    "template scaffold",
+    "P30",
+    "network science",
+    "network routing",
+    "reaction-diffusion",
+    "entropy",
     "UTAC",
     "CREP",
     "open science"
