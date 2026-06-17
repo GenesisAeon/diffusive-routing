@@ -10,7 +10,7 @@ No cookiecutter, no Jinja2, no magic. Just a clean CLI that produces a fully wor
 
 ---
 
-## Install
+## Installation
 
 ```bash
 pip install diamond-setup
@@ -79,6 +79,23 @@ uv run pytest
 ## Extending
 
 Adding a new template is one Python file. See [docs/templates.md](docs/templates.md).
+
+## Role in the GenesisAeon Ecosystem
+
+`diamond-setup` is package **P-INFRA-1** in the GenesisAeon ecosystem,
+covering the **ecosystem infrastructure / template scaffold** domain. It
+is the scaffolding tool used to generate the initial project skeleton
+(`pyproject.toml`, CI, pre-commit, `AGENT.md` release rules, and —
+optionally — the `genesis` preset's `domains.yaml` + entropy-table bridge)
+for every other GenesisAeon repository, so it is not modeled as having a
+CREP `Γ` coupling value of its own.
+
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PLACEHOLDER.svg)](https://doi.org/10.5281/zenodo.PLACEHOLDER)
+
+DOI will be assigned automatically on first GitHub Release once
+Zenodo–GitHub integration is enabled for this repo.
 
 ---
 
