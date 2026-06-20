@@ -1,33 +1,31 @@
 [project]
-name = "diamond-setup"
+name = "diffusive-routing"
 version = "1.0.0"
-description = "Universal Python project scaffold â€” generate professional project skeletons in seconds"
+description = "Entropy-minimizing network routing — packets flow along paths of minimum entropic resistance (GenesisAeon Package 30)"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "GenesisAeon" }]
 requires-python = ">=3.11"
-keywords = ["scaffold", "template", "cli", "project-generator", "skeleton"]
+keywords = ["routing", "network-science", "entropy", "utac", "crep", "diffusion"]
 classifiers = [
-    "Development Status :: 5 - Production/Stable",
+    "Development Status :: 4 - Beta",
     "Environment :: Console",
-    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
-    "Topic :: Software Development :: Code Generators",
+    "Topic :: System :: Networking",
 ]
 dependencies = [
     "typer>=0.12.0",
     "rich>=13.7.0",
-    "pyyaml>=6.0",
-    "pydantic>=2.7",
+    "networkx>=3.2",
 ]
 
 [project.optional-dependencies]
-docs = [
-    "mkdocs>=1.6.0",
-    "mkdocs-material>=9.5.0",
+viz = [
+    "matplotlib>=3.8",
 ]
 dev = [
     "ruff>=0.6.0",
@@ -38,13 +36,13 @@ dev = [
 ]
 
 [project.scripts]
-diamond = "diamond_setup.cli:app"
+diffusive-routing = "diffusive_routing.cli:app"
 
 [project.urls]
-Homepage = "https://github.com/GenesisAeon/diamond-setup"
-Repository = "https://github.com/GenesisAeon/diamond-setup"
-Documentation = "https://genesisaeon.github.io/diamond-setup"
-Issues = "https://github.com/GenesisAeon/diamond-setup/issues"
+Homepage = "https://github.com/GenesisAeon/diffusive-routing"
+Repository = "https://github.com/GenesisAeon/diffusive-routing"
+Documentation = "https://genesisaeon.github.io/diffusive-routing"
+Issues = "https://github.com/GenesisAeon/diffusive-routing/issues"
 Zenodo = "https://doi.org/10.5281/zenodo.XXXXXXX"
 
 [build-system]
@@ -52,7 +50,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/diamond_setup"]
+packages = ["src/diffusive_routing"]
 
 [tool.ruff]
 line-length = 100
@@ -67,7 +65,7 @@ ignore = ["B008"]  # typer uses function calls in defaults
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "--cov=diamond_setup --cov-report=term-missing -v"
+addopts = "--cov=diffusive_routing --cov-report=term-missing -v"
 
 [tool.coverage.run]
 source = ["src"]
@@ -79,4 +77,8 @@ strict = true
 warn_return_any = true
 warn_unused_configs = true
 ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "diffusive_routing.cli"
+disable_error_code = ["untyped-decorator"]
 

@@ -48,16 +48,3 @@ jobs:
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: coverage.xml
-
-  docs:
-    name: Docs (mkdocs --strict)
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - name: Install dev and docs dependencies
-        run: pip install -e ".[dev,docs]"
-      - name: Build docs
-        run: mkdocs build --strict
