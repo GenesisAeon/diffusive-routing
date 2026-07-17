@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "diffusive-routing"
+version: "1.0.0"
+date-released: "2026-06-20"
+authors:
+  - name: "GenesisAeon"
+repository-code: "https://github.com/GenesisAeon/diffusive-routing"
+license: MIT
+abstract: "Entropy-minimizing network routing — packets flow along paths of minimum entropic resistance (GenesisAeon Package 30)"
+keywords:
+  - GenesisAeon
+  - UTAC
+  - CREP
+  - open-science
+  - routing
+  - network-science
+  - entropy
+  - utac
