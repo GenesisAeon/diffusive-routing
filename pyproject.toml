@@ -43,7 +43,7 @@ Homepage = "https://github.com/GenesisAeon/diffusive-routing"
 Repository = "https://github.com/GenesisAeon/diffusive-routing"
 Documentation = "https://genesisaeon.github.io/diffusive-routing"
 Issues = "https://github.com/GenesisAeon/diffusive-routing/issues"
-Zenodo = "https://doi.org/10.5281/zenodo.XXXXXXX"
+Zenodo = "https://doi.org/10.5281/zenodo.20772388"
 
 [build-system]
 requires = ["hatchling"]
